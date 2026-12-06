@@ -119,7 +119,7 @@ const MainNav: React.FC<MainNavProps> = ({ data }) => {
               </SheetTitle>
 
               <p className="text-sm text-neutral-500">
-                Find exactly what you're looking for.
+                Find exactly what you&apos;re looking for.
               </p>
             </SheetHeader>
 

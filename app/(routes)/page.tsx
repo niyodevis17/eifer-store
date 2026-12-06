@@ -37,7 +37,7 @@ const HomePage = async () => {
             More than shopping.
             <br />
             <span className="font-light italic font-serif text-neutral-500">
-              It's a statement.
+              It&apos;s a statement.
             </span>
           </h1>
 
