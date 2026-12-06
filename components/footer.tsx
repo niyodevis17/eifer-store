@@ -12,7 +12,7 @@ const Footer = () => {
       <div className="relative mx-auto flex max-w-screen-xl flex-col items-center justify-between gap-4 px-4 py-6 sm:flex-row">
 
         <p className="text-center text-xs font-semibold text-gray-600 sm:absolute sm:left-1/2 sm:-translate-x-1/2">
-          &copy; {new Date().getFullYear()} Fake Store. All rights reserved.
+          &copy; {new Date().getFullYear()} Eifer Store. All rights reserved.
         </p>
 
         <nav
