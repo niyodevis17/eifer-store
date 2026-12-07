@@ -12,14 +12,14 @@ const TermsOfUsePage = () => (
   <ContentPage
     eyebrow="Eifer Store"
     title="Terms of Use"
-    intro="These terms apply when you visit or use the Eifer Store website. By using the site, you agree to these terms."
+    intro="Eifer Store (“Eifer,” “we,” “us,” or “our”) operates this website. These Terms of Use apply when you access or use the store. If you do not agree to them, do not use the website."
   >
     <section>
       <h2 className="text-xl font-semibold text-neutral-950">
-        Store operator and contact
+        Who we are
       </h2>
       <p className="mt-2">
-        The store is operated by Eifer Store, located at KN 7 Ave, Kigali,
+        Eifer Store operates this online store and is based at KN 7 Ave, Kigali,
         Rwanda. Questions about these terms can be sent to{" "}
         <a
           className="font-medium text-neutral-950 underline underline-offset-4"
@@ -38,9 +38,10 @@ const TermsOfUsePage = () => (
       <p className="mt-2">
         Product descriptions, images, prices, and availability are provided for
         general information and may change. We try to display products
-        accurately, but screens may show colors differently and occasional
-        errors may occur. If we discover an error affecting an order, we will
-        contact you where reasonably possible before fulfilling it.
+        accurately, but screens and devices may display colors differently, and
+        occasional errors or omissions may occur. If we discover a material
+        error affecting an order, we will take reasonable steps to contact you
+        before fulfilling it.
       </p>
     </section>
 
@@ -51,15 +52,16 @@ const TermsOfUsePage = () => (
       <p className="mt-2">
         Adding an item to your cart does not place an order. When you proceed to
         checkout, the store sends the product IDs in your cart to its commerce
-        API to start a checkout session. An order is subject to confirmation
-        through the checkout process. The payment or checkout provider may
-        require you to accept its separate terms before completing payment.
+        API to start a checkout session. An order is not complete until it is
+        accepted or confirmed through checkout. The checkout or payment
+        provider may require you to accept its separate terms before completing
+        payment.
       </p>
       <p className="mt-2">
-        Any applicable delivery charges, taxes, payment details, and order
-        information should be reviewed in checkout before you confirm a
-        purchase. If information needed to complete a purchase is not shown,
-        contact us before proceeding.
+        Before confirming a purchase, review the final price, currency,
+        delivery charges, taxes, delivery information, and any other order
+        details shown at checkout. If material information you need is missing
+        or unclear, contact us before proceeding.
       </p>
     </section>
 
@@ -68,9 +70,10 @@ const TermsOfUsePage = () => (
         Delivery, returns, and refunds
       </h2>
       <p className="mt-2">
-        Delivery options, estimates, and any return or refund conditions
-        applicable to an order will be provided at checkout or with the order
-        information. Contact us at{" "}
+        Delivery options and estimates, along with any return or refund
+        conditions for an order, will be provided at checkout or with the order
+        information. Review those details before placing your order. Contact us
+        at{" "}
         <a
           className="font-medium text-neutral-950 underline underline-offset-4"
           href="mailto:david@eifer.corp"
@@ -87,13 +90,13 @@ const TermsOfUsePage = () => (
         Acceptable use and intellectual property
       </h2>
       <p className="mt-2">
-        You may use the site for lawful personal shopping and information. You
-        must not misuse the site, interfere with its operation, attempt
-        unauthorized access, or use it to violate another person&apos;s rights.
-        The site and its content are owned by or licensed to Eifer Store and
-        protected by applicable intellectual property laws. You may not copy,
-        distribute, or commercially exploit site content without permission,
-        except where the law allows.
+        You may use the site for lawful shopping and information. You must not
+        misuse it, interfere with its operation, attempt unauthorized access,
+        introduce malicious code, or use it to violate another person&apos;s
+        rights. The site and its content are owned by or licensed to Eifer
+        Store and protected by applicable intellectual property laws. You may
+        not reproduce, distribute, or commercially exploit site content
+        without permission, except where the law allows.
       </p>
     </section>
 
@@ -104,9 +107,10 @@ const TermsOfUsePage = () => (
       <p className="mt-2">
         The site may link to or rely on third-party services, including
         analytics and checkout services. Those services are governed by their
-        own terms. We work to keep the site available and accurate, but do not
-        guarantee uninterrupted access or that every feature will always be
-        error-free.
+        own terms and policies, and we are not responsible for their
+        independent operation. We work to keep the site available and accurate,
+        but do not guarantee uninterrupted access or that every feature will
+        always be error-free.
       </p>
     </section>
 
@@ -115,11 +119,13 @@ const TermsOfUsePage = () => (
         Liability and changes
       </h2>
       <p className="mt-2">
-        To the extent permitted by applicable law, Eifer Store is not
-        responsible for indirect or consequential loss arising from use of the
-        site. These terms do not limit liability or remedies that cannot
-        lawfully be limited. We may update the site or these terms; the date at
-        the top of this page indicates when this version was published.
+        To the extent permitted by applicable law, Eifer Store is not liable
+        for indirect or consequential loss arising from use of the site. These
+        terms do not exclude or limit liability, rights, or remedies that
+        cannot lawfully be excluded or limited. We may update the site or these
+        terms; the “Last updated” date at the top of this page indicates when
+        this version was published. Changes apply from publication or any
+        later effective date we specify, subject to any notice required by law.
       </p>
     </section>
 
@@ -129,9 +135,20 @@ const TermsOfUsePage = () => (
       </h2>
       <p className="mt-2">
         These terms are governed by the laws of Rwanda, subject to any
-        mandatory consumer protections that apply to you. Disputes are subject
-        to the jurisdiction of the competent courts in Rwanda, unless
+        mandatory consumer protections that apply to you. Any dispute is
+        subject to the jurisdiction of the competent courts in Rwanda, unless
         applicable law provides otherwise.
+      </p>
+      <p className="mt-2">
+        For information about how we handle personal information when you use
+        the store, please read our{" "}
+        <a
+          className="font-medium text-neutral-950 underline underline-offset-4"
+          href="/privacy-policy"
+        >
+          Privacy Policy
+        </a>
+        .
       </p>
     </section>
   </ContentPage>

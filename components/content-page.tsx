@@ -27,7 +27,7 @@ const ContentPage: React.FC<ContentPageProps> = ({
           </h1>
           <p className="mt-4 text-base leading-7 text-neutral-600">{intro}</p>
           <p className="mt-5 text-xs text-neutral-500">
-            Last updated: December 6, 2026
+            Last updated: December 7, 2026
           </p>
         </header>
         <div className="mt-10 space-y-9 text-sm leading-7 text-neutral-700">
